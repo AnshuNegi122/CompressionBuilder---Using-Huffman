@@ -1,4 +1,3 @@
-node_modules
-.vscode
-ppt_content.md 
-QUICKSTART.md
+node_modules/
+.vscode/
+.env
